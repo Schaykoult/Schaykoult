@@ -1,8 +1,8 @@
 # Francisco Campos da Costa, PhD
 
-**AI governance · Legal assurance · Climate resilience · International law**
+**AI Governance & Regulatory Risk | Legal Assurance | Space Law & Climate Resilience**
 
-I teach law at the State University of Maranhão (UEMA) in Brazil. I build tools and write decision briefs to help teams assess AI suppliers, investigate gaps in human oversight and decide when a pilot should pause.
+I help research, policy and legal teams translate regulatory questions into evidence requests, practical checks and accountable decisions. I am a law professor (Professor Adjunto) at the State University of Maranhão (UEMA), Brazil, with a PhD in International Environmental Law and completed postdoctoral research in fundamental rights.
 
 [One-page portfolio (PDF)](https://github.com/Schaykoult/Projeto-international/blob/main/portfolio-en.pdf) · [Research, publications and project scopes](https://github.com/Schaykoult/Projeto-international)
 
@@ -18,11 +18,22 @@ I teach law at the State University of Maranhão (UEMA) in Brazil. I build tools
 
 Both examples use fictional data. They illustrate independent work and make no claim of client outcomes or institutional endorsement.
 
+## Advisory and research scopes
+
+| Decision | Proposed deliverables |
+| --- | --- |
+| Assess an AI supplier | Evidence checklist, decision memo and risk register |
+| Review an automated decision | Comparative regulatory brief, oversight test and action plan |
+| Compare policy or regulatory options | Annotated legal analysis and recommendations |
+| Assess climate or space-technology governance | Regulatory landscape, evidence gaps and risk priorities |
+
+[Full advisory portfolio and research links](https://github.com/Schaykoult/Projeto-international#remote-collaboration) · [LinkedIn](https://www.linkedin.com/in/drfccosta/) · [ORCID](https://orcid.org/0000-0002-2444-7849)
+
 ## Research and collaboration
 
 I hold a PhD in International Environmental Law and a master’s degree in International Law from UNISANTOS. My postdoctoral research focused on fundamental rights. My research also covers digital rights and the governance of sustainable space activities.
 
-I co-authored a [chapter on digital twins and flood resilience in Brazilian cities](https://negocios.forumconhecimento.com.br/produto/inteligencia-artificial-e-relacoes-privadas-volume-1-152978) with Cássius Guimarães Chai. I welcome remote research and advisory projects compatible with my professional commitments.
+Selected publications: [Flood Resilient Smart Cities and Urban Safety](https://doi.org/10.4236/blr.2023.143083); [Legal Strategies to Combat the Disruptive Effects of Technology on Democratic Institutions](https://doi.org/10.55658/gpcdsdemocracyandconstitutionalism18); [The Impact of Reglobalization on the Rights and Opportunities of Migrants and Refugees (Springer)](https://doi.org/10.1007/978-3-032-07236-8_20). I co-authored a [chapter on digital twins and flood resilience in Brazilian cities](https://negocios.forumconhecimento.com.br/produto/inteligencia-artificial-e-relacoes-privadas-volume-1-152978) with Cássius Guimarães Chai. I welcome remote research and advisory projects compatible with my professional commitments.
 
 ## Em português
 
