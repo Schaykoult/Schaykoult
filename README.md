@@ -1,27 +1,29 @@
 # Francisco Campos da Costa, PhD
 
-**Legal scholarship at the intersection of international law, responsible AI and sustainable public infrastructure.**
+**AI governance · Legal assurance · Climate resilience · International law**
 
-I am a Brazilian university law professor (Professor Adjunto, UEMA), with a PhD in International Environmental Law, a Master's in International Law (UNISANTOS), and postdoctoral research in fundamental rights. My work bridges legal and regulatory analysis, public policy, and technology governance.
+I teach law at the State University of Maranhão (UEMA) in Brazil. I build tools and write decision briefs to help teams assess AI suppliers, investigate gaps in human oversight and decide when a pilot should pause.
 
-## Areas of work
+[One-page portfolio (PDF)](https://github.com/Schaykoult/Projeto-international/blob/main/portfolio-en.pdf) · [Research, publications and project scopes](https://github.com/Schaykoult/Projeto-international)
 
-- **AI governance and legal assurance:** regulatory assessment, accountability, human oversight and evaluation of AI-related legal risks.
-- **Climate resilience:** urban flooding, digital twins, environmental responsibility and risk governance.
-- **International and space law:** sustainable space activities, licensing, orbital governance and environmental compliance.
-- **Digital rights:** fundamental rights, data protection, platform accountability and technology contracts.
+## Two decisions from my work samples
 
-## International experience
+**Should a city pilot a flood monitoring system?** The supplier detected 120 of 140 floods. One district accounted for 15 of the 20 misses. I recommended deferring approval and set out what the buyer should ask the supplier to demonstrate.
 
-Research internship at the Max Planck Institute in Germany; collaboration with WaterLex (2013); presentations in English at UNOOSA and ACUNS (LUISS University, Rome, 2018); Jessup Moot Court participation. Additional legal qualifications in digital, contract, maritime and port law.
+[Read the decision memo](https://github.com/Schaykoult/flood-ai-procurement-review-v1-1/blob/main/decision-memo.pdf) · [Reproduce the analysis in Python](https://github.com/Schaykoult/flood-ai-procurement-review-v1-1)
 
-## Selected work
+**Can a recruiter reverse an automated rejection?** A reviewer could see the decision but could not change it. I used an offline prototype to map the evidence gaps and designed a test of the reviewer’s ability to intervene before an applicant receives a rejection.
 
-- [Professional research portfolio](https://github.com/Schaykoult/Projeto-international) — research interests, academic background and selected publications.
-- [Digital twins and flood-resilient Brazilian smart cities](https://negocios.forumconhecimento.com.br/produto/inteligencia-artificial-e-relacoes-privadas-volume-1-152978) — chapter co-authored with Cássius Guimarães Chai, in *Inteligência artificial e relações privadas*, vol. 1 (Editora Fórum; Portuguese).
+[Read the EU–Brazil hiring brief and proposed test](https://github.com/Schaykoult/Projeto-international/blob/main/hiring-review.md)
 
-I welcome discussions about remote, deliverable-based research and advisory collaborations compatible with my existing professional commitments.
+Both examples use fictional data. They illustrate independent work and make no claim of client outcomes or institutional endorsement.
 
-*Public materials only. Confidential prototypes, institutional work, unpublished methods and security evidence are not disclosed here.*
+## Research and collaboration
 
-**Português:** professor adjunto de Direito, doutor em Direito Ambiental Internacional e pesquisador com experiência de pós-doutorado em direitos fundamentais. Atuação em governança de IA, resiliência climática, Direito Internacional e Espacial.
+I hold a PhD in International Environmental Law and a master’s degree in International Law from UNISANTOS. My postdoctoral research focused on fundamental rights. My research also covers digital rights and the governance of sustainable space activities.
+
+I co-authored a [chapter on digital twins and flood resilience in Brazilian cities](https://negocios.forumconhecimento.com.br/produto/inteligencia-artificial-e-relacoes-privadas-volume-1-152978) with Cássius Guimarães Chai. I welcome remote research and advisory projects compatible with my professional commitments.
+
+## Em português
+
+Sou professor adjunto de Direito na UEMA. Investigo como avaliar fornecedores de IA, proteger direitos fundamentais e reduzir riscos em projetos de infraestrutura pública. O [portfólio](https://github.com/Schaykoult/Projeto-international) reúne minha trajetória acadêmica e exemplos de pareceres com dados fictícios.
